@@ -1,0 +1,34 @@
+[package]
+name = "rust-binutils"
+version = "0.1.0"
+edition = "2021"
+description = "Small Rust binutils-style tools that run on macOS"
+license = "MIT"
+
+[lib]
+name = "rust_binutils"
+path = "src/lib.rs"
+
+[[bin]]
+name = "rust-strings"
+path = "src/bin/rust-strings.rs"
+
+[[bin]]
+name = "rust-size"
+path = "src/bin/rust-size.rs"
+
+[[bin]]
+name = "rust-nm"
+path = "src/bin/rust-nm.rs"
+
+[[bin]]
+name = "rust-objdump"
+path = "src/bin/rust-objdump.rs"
+
+[[bin]]
+name = "rust-readelf"
+path = "src/bin/rust-readelf.rs"
+
+[[bin]]
+name = "rust-ar"
+path = "src/bin/rust-ar.rs"

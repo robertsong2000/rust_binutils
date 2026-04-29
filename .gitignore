@@ -1,0 +1,19 @@
+# Rust build output
+/target/
+
+# Local editor and IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS metadata
+.DS_Store
+
+# Generated archives and object files from manual testing
+*.a
+*.o
+*.so
+*.dylib
+*.dSYM/
